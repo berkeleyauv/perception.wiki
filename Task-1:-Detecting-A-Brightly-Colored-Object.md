@@ -15,3 +15,5 @@ Get the contour that best represents the object you are have chosen in frame, an
 
 # Checkpoint 1E
 Draw a bounding box or an enclosing circle around the object, depending on what is appropriate. Display this in vis by returning the right frames and in the right format (Hint: look at the return in Checkpoint 1D).  
+
+(Next Page)[https://github.com/berkeleyauv/perception/wiki/Task-2:-Identifying-the-Center-of-the-Gate]
