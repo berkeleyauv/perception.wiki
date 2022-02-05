@@ -8,3 +8,5 @@ In order to use Vis, please look at the [README](https://github.com/berkeleyauv/
 
 ## Checkpoint #0:
 Be able to run Vis with webcam or other video from the test dataset on the README with an algorithm listed in this [file](https://github.com/berkeleyauv/perception/blob/master/perception/__init__.py).
+
+[Next Page](https://github.com/berkeleyauv/perception/wiki/Task-1:-Detecting-A-Brightly-Colored-Object)
